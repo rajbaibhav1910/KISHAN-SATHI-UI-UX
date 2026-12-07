@@ -1,4 +1,4 @@
-﻿﻿﻿# Kishan Sathi — UI/UX Design
+﻿# Kishan Sathi — UI/UX Design
 
 Kishan Sathi (किसान साथी — "Farmer's Companion") is a mobile app concept designed to help farmers access crop advisory, market prices, weather updates, government schemes, and community support — all in one place. This repository contains the UI/UX design work for the project.
 
@@ -8,7 +8,7 @@ Farmers, especially in rural areas, often lack a single, easy-to-use platform to
 
 ## Design Preview
 
-> Add screenshots of your key screens below. Example format:
+> Add screenshots of key screens below. Example format:
 
 | Splash Screen | Home Dashboard | Crop Advisory |
 | :---: | :---: | :---: |
@@ -29,7 +29,7 @@ The flow covers: Splash → Language Selection → Login/Sign Up → Home Dashbo
 - 🌾 **Crop Advisory** — sowing tips and crop-care guidance
 - 💰 **Mandi Prices** — live market rate tracking
 - 🌦️ **Weather Forecast** — localized weather alerts
-- 🏛️ **Government Schemes** — subside and loan information
+- 🏛️ **Government Schemes** — subsidy and loan information
 - 👥 **Community** — farmer-to-farmer Q&A and helpline access
 - 🎙️ **Voice Input** — accessibility support for low-literacy users
 - 📶 **Offline Mode** — cached data indicator for low-connectivity areas
@@ -41,7 +41,6 @@ Small and marginal farmers, primarily in rural India, who need simple, localized
 ## Tools Used
 
 - Figma (UI design & prototyping)
-
 
 ## Repository Structure
 
