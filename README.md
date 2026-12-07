@@ -1,4 +1,4 @@
-﻿# Kishan Sathi — UI/UX Design
+﻿﻿# Kishan Sathi — UI/UX Design
 
 Kishan Sathi (किसान साथी — "Farmer's Companion") is a mobile app concept designed to help farmers access crop advisory, market prices, weather updates, government schemes, and community support — all in one place. This repository contains the UI/UX design work for the project.
 
